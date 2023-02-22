@@ -1,8 +1,8 @@
 # Sommaire
 
-1. [Résumé de la première réunion : 22 octobre 2021](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-premi%C3%A8re-r%C3%A9union-22-octobre-2021)
-2. [Résumé de la deuxième réunion : 18 novembre 2021](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-deuxi%C3%A8me-r%C3%A9union-18-novembre-2021)
-3. [Résumé de la troisième réunion : 4 février 2022](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-troisi%C3%A8me-r%C3%A9union-4-f%C3%A9vrier-2022)
+1. [Résumé de la première réunion : 22 octobre 2021](https://github.com/rharkor/second-tour/wiki/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-premi%C3%A8re-r%C3%A9union-22-octobre-2021)
+2. [Résumé de la deuxième réunion : 18 novembre 2021](https://github.com/rharkor/second-tour/wiki/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-deuxi%C3%A8me-r%C3%A9union-18-novembre-2021)
+3. [Résumé de la troisième réunion : 4 février 2022](https://github.com/rharkor/second-tour/wiki/R%C3%A9union-avec-le-client#r%C3%A9sum%C3%A9-de-la-troisi%C3%A8me-r%C3%A9union-4-f%C3%A9vrier-2022)
 
 <br>
 

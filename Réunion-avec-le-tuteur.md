@@ -1,7 +1,7 @@
 # Sommaire
 
-1. [Résumé de la première réunion : 1er décembre 2021](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/R%C3%A9union-avec-le-tuteur#r%C3%A9union-du-1er-d%C3%A9cembre-2021)
-2. [Résumé de la première réunion : 2 Mars 2022](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/R%C3%A9union-avec-le-tuteur#r%C3%A9union-du-2-mars-2022)
+1. [Résumé de la première réunion : 1er décembre 2021](https://github.com/rharkor/second-tour/wiki/R%C3%A9union-avec-le-tuteur#r%C3%A9union-du-1er-d%C3%A9cembre-2021)
+2. [Résumé de la première réunion : 2 Mars 2022](https://github.com/rharkor/second-tour/wiki/R%C3%A9union-avec-le-tuteur#r%C3%A9union-du-2-mars-2022)
 
 <br>
 

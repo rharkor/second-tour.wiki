@@ -1,15 +1,15 @@
 # Sommaire
 
-1. [Sujet de base](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#sujet-de-base)
-2. [Notre équipe](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#notre-%C3%A9quipe)
-3. [Logiciels/Applications utilisées](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#logicielsapplications-utilis%C3%A9es)
-4. [Langage de programmation utiliser](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#langage-de-programmation-utiliser)
-   - [Pour le frontend](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#pour-le-frontend)
-   - [Pour le backend](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#pour-le-backend)
-   - [Pour l'API](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#pour-lapi)
-   - [Pour la base de donnée](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#pour-la-base-de-donn%C3%A9e)
-5. [Framework utilisé](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#framework-utilis%C3%A9)
-6. [Schéma des relations avec l'API](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Pr%C3%A9sentation-du-projet#sch%C3%A9ma-des-relations-avec-lapi)
+1. [Sujet de base](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#sujet-de-base)
+2. [Notre équipe](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#notre-%C3%A9quipe)
+3. [Logiciels/Applications utilisées](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#logicielsapplications-utilis%C3%A9es)
+4. [Langage de programmation utiliser](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#langage-de-programmation-utiliser)
+   - [Pour le frontend](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#pour-le-frontend)
+   - [Pour le backend](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#pour-le-backend)
+   - [Pour l'API](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#pour-lapi)
+   - [Pour la base de donnée](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#pour-la-base-de-donn%C3%A9e)
+5. [Framework utilisé](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#framework-utilis%C3%A9)
+6. [Schéma des relations avec l'API](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#sch%C3%A9ma-des-relations-avec-lapi)
 
 # Sujet de base
 
@@ -82,7 +82,7 @@ Patrick Spiteri : [patrick.spiteri@ac-poitiers.fr](mailto:patrick.spiteri@ac-poi
 
 ![framework](uploads/8fdb890b7be9f6abda8dacb84e68b2be/framework.png)
 
-Nous avons mit à votre disposition une [documentation](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Documentation-Flask) pour vous permettre une première prise en main rapide.
+Nous avons mit à votre disposition une [documentation](https://github.com/rharkor/second-tour/wiki/Documentation-Flask) pour vous permettre une première prise en main rapide.
 
 # Schéma des relations avec l'API
 

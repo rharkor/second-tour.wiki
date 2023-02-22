@@ -108,6 +108,6 @@ Et pour le suivi global du projet, nous avons utilisé une arborescence.
 
 ### Eléments non prévus initialement ou abandonnés
 
-La mise en place d'une [API](https://forge.iut-larochelle.fr/lhuort/pts2021_sujet14/-/wikis/Documentation-de-l'API#documentation-de-lapi) n'était pas du tout prévue dans notre vision du projet initial, la raison est que nous n'avions pas encore appris cette notion lors de nos cours. Cependant nous avons eu assez de temps pour mettre en place une API fonctionnelle. 
+La mise en place d'une [API](https://github.com/rharkor/second-tour/wiki/Documentation-de-l'API#documentation-de-lapi) n'était pas du tout prévue dans notre vision du projet initial, la raison est que nous n'avions pas encore appris cette notion lors de nos cours. Cependant nous avons eu assez de temps pour mettre en place une API fonctionnelle. 
 
 Au cours de projet aucune fonctionnalités que nous avions choisis d'implémenter n'a été abandonnée, chacune des User Stories a pu être terminée dans les temps. Ainsi que les dernières modifications demandées par Monsieur GIRAUD. 
