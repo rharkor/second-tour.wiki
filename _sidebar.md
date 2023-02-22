@@ -7,6 +7,7 @@
 - [Framework utilisé](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#framework-utilis%C3%A9)
 - [Schéma des relations avec l'API](https://github.com/rharkor/second-tour/wiki/Pr%C3%A9sentation-du-projet#sch%C3%A9ma-des-relations-avec-lapi)
 
+
 #### 2. [Charte graphique](https://github.com/rharkor/second-tour/wiki/Charte-graphique)
 
 - [Logo](https://github.com/rharkor/second-tour/wiki/Charte-graphique#1-logo)
@@ -61,7 +62,7 @@
 #### 9. [Gestion de projet](https://github.com/rharkor/second-tour/wiki/Gestion-de-projet#gestion-du-projet)
 - [Périmètre du projet](https://github.com/rharkor/second-tour/wiki/Gestion-de-projet#p%C3%A9rim%C3%A8tre-du-projet)
 - [Organisation du projet](https://github.com/rharkor/second-tour/wiki/Gestion-de-projet#organisation-du-projet)
-     
+
 #### 10. [Projet réalisé](https://github.com/rharkor/second-tour/wiki/Projet-r%C3%A9alis%C3%A9)
 - [Fonctionnalités implémentées](https://github.com/rharkor/second-tour/wiki/Projet-r%C3%A9alis%C3%A9#fonctionnalit%C3%A9s-impl%C3%A9ment%C3%A9es)
 - [Rétrospective finale](https://github.com/rharkor/second-tour/wiki/Projet-r%C3%A9alis%C3%A9#r%C3%A9trospective-finale)
